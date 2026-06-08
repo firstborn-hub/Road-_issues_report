@@ -1,0 +1,27 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:#050b18;
+color:white;
+height:100vh;
+}
+
+.header{
+padding:20px;
+text-align:center;
+background:#0b1120;
+}
+
+.header h1{
+color:#00e5ff;
+}
+
+#map{
+height:calc(100vh - 90px);
+width:100%;
+}

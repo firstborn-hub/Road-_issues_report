@@ -1,0 +1,73 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:#050b18;
+color:white;
+padding:30px;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+}
+
+h1{
+text-align:center;
+margin-bottom:30px;
+color:#00e5ff;
+}
+
+.search-box{
+margin-bottom:25px;
+}
+
+.search-box input{
+width:100%;
+padding:15px;
+background:#111827;
+border:none;
+border-radius:15px;
+color:white;
+}
+
+.issue-card{
+background:#0b1120;
+padding:20px;
+margin-bottom:20px;
+border-radius:20px;
+
+border:1px solid rgba(0,229,255,.15);
+
+box-shadow:
+0 0 15px rgba(0,229,255,.08);
+}
+
+.top{
+display:flex;
+justify-content:space-between;
+margin-bottom:15px;
+}
+
+.pending{
+background:#facc15;
+color:black;
+padding:5px 12px;
+border-radius:20px;
+}
+
+.progress{
+background:#3b82f6;
+padding:5px 12px;
+border-radius:20px;
+}
+
+.resolved{
+background:#22c55e;
+padding:5px 12px;
+border-radius:20px;
+}

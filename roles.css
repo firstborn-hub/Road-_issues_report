@@ -1,0 +1,45 @@
+body{
+background:#050b18;
+font-family:'Segoe UI',sans-serif;
+color:white;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.container{
+text-align:center;
+}
+
+.roles{
+display:flex;
+gap:25px;
+margin-top:30px;
+}
+
+.role-card{
+background:#0b1120;
+padding:25px;
+width:280px;
+border-radius:20px;
+border:1px solid rgba(0,229,255,.15);
+}
+
+.role-card h2{
+color:#00e5ff;
+margin-bottom:15px;
+}
+
+.role-card p{
+margin-bottom:20px;
+}
+
+.role-card button{
+padding:12px 20px;
+border:none;
+border-radius:10px;
+background:#00e5ff;
+font-weight:bold;
+cursor:pointer;
+}
